@@ -10,7 +10,7 @@ export const editLayerContent: EditLayerContent = {
   schemaVersion: 2,
   scalars: {
     "0a06aa1567428278": "A selection of finished fencing, gates, decking and garden builds from around the Dearne Valley.",
-    "0e006cc85e5245b6": "Get in touch",
+    "0e006cc85e5245b6": "Get in touch (beta cert)",
     "1bba5d0740e1ae97": "Fencing and landscaping work across Wath upon Dearne and the Dearne Valley, from a single fence run to a whole garden.",
     "1e955de3cb5a7e05": "Fencing and bespoke gates",
     "1fa90f38d80ab86d": "What Dearne Valley homeowners say",
@@ -260,14 +260,7 @@ export const editLayerContent: EditLayerContent = {
         id: "item_cad99155",
         fields: {
           "desc": "Closed-board and panel fencing with concrete posts and gravel boards, set plumb and true, from a single run to the whole boundary.",
-          "name": "Fencing",
-        },
-      },
-      {
-        id: "item_c9d98fc2",
-        fields: {
-          "desc": "Bespoke wooden and metal gates made and hung to fit the opening, built robust and finished to match the fencing.",
-          "name": "Gates",
+          "name": "Fencing (updated)",
         },
       },
       {
@@ -278,6 +271,13 @@ export const editLayerContent: EditLayerContent = {
         },
       },
       {
+        id: "item_c9d98fc2",
+        fields: {
+          "desc": "Bespoke wooden and metal gates made and hung to fit the opening, built robust and finished to match the fencing.",
+          "name": "Gates",
+        },
+      },
+      {
         id: "item_c7d98c9c",
         fields: {
           "desc": "Summerhouses, garden rooms, sheds and log stores built on site, sound and weather-ready.",
@@ -285,10 +285,10 @@ export const editLayerContent: EditLayerContent = {
         },
       },
       {
-        id: "item_c6d98b09",
+        id: "item_0dc5a08af90442fe",
         fields: {
-          "desc": "Full garden transformations: sleeper walls, planting, stone, gravel and lighting, brought together into one finished space.",
-          "name": "Landscaping",
+          "desc": "Added during pre-beta certification",
+          "name": "Beta certification service",
         },
       },
       ],
