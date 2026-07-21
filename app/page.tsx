@@ -1,3 +1,4 @@
+import { editLayerContent } from "../editlayer/content";
 import { SiteEnhancements } from "@/components/SiteEnhancements";
 import { QuoteForm } from "@/components/QuoteForm";
 
@@ -9,84 +10,46 @@ const GOOGLE_URL = "https://maps.google.com/?cid=3943460851961625417";
 // and metal gates, decking, garden rooms / summerhouses, log and bin stores, sleeper
 // walls) and the review evidence (whole gardens transformed, gates made and fitted,
 // summerhouse built). Single gold dot marker per row.
-const services = [
-  {
-    name: "Fencing",
-    desc: "Closed-board and panel fencing with concrete posts and gravel boards, set plumb and true, from a single run to the whole boundary.",
-  },
-  {
-    name: "Gates",
-    desc: "Bespoke wooden and metal gates made and hung to fit the opening, built robust and finished to match the fencing.",
-  },
-  {
-    name: "Decking and patios",
-    desc: "Timber decking and paved patios laid level and framed to the garden, ready to step straight out onto.",
-  },
-  {
-    name: "Garden rooms and summerhouses",
-    desc: "Summerhouses, garden rooms, sheds and log stores built on site, sound and weather-ready.",
-  },
-  {
-    name: "Landscaping",
-    desc: "Full garden transformations: sleeper walls, planting, stone, gravel and lighting, brought together into one finished space.",
-  },
-];
+const services = editLayerContent.collections["col_services_aea0d991"].items.map((item) => ({
+  id: item.id,
+  "name": item.fields["name"],
+  "desc": item.fields["desc"],
+}));
 
 // HERO is 01 (finished garden build: timber-clad garden room, stone-faced raised pond,
 // paved steps and fencing, well lit, no people, crops cleanly full-bleed). Gallery is
 // the remaining finished work. 10 excluded (a raised deck with an unplanted soil bed).
-const gallery = [
-  { src: "/assets/images/02-places.webp", cap: "Closed-board fencing, Dearne Valley" },
-  { src: "/assets/images/05-places.webp", cap: "Summerhouse and decking, Rotherham" },
-  { src: "/assets/images/03-places.webp", cap: "Garden decking, Wath upon Dearne" },
-  { src: "/assets/images/07-places.webp", cap: "Garden room build, Rotherham" },
-  { src: "/assets/images/04-places.webp", cap: "Sleeper wall and lighting, Dearne Valley" },
-  { src: "/assets/images/06-places.webp", cap: "Timber log store, Wath upon Dearne" },
-  { src: "/assets/images/09-places.webp", cap: "Bespoke bin store, Rotherham" },
-  { src: "/assets/images/08-places.webp", cap: "Metal gates and railings, Rotherham" },
-];
+const gallery = editLayerContent.collections["col_gallery_81e5fb49"].items.map((item) => ({
+  id: item.id,
+  "src": item.fields["src"],
+  "cap": item.fields["cap"],
+}));
 
-const stats = [
-  { num: "5.0", label: "Google rating" },
-  { num: "55", label: "Google reviews" },
-  { num: "6 days", label: "Monday to Saturday" },
-];
+const stats = editLayerContent.collections["col_stats_f56071f0"].items.map((item) => ({
+  id: item.id,
+  "num": item.fields["num"],
+  "label": item.fields["label"],
+}));
 
-const districts = [
-  "Brampton Bierlow", "Swinton", "Mexborough", "Wombwell", "Bolton upon Dearne", "Goldthorpe",
-  "Rawmarsh", "Kilnhurst", "Elsecar", "Hoyland", "Conisbrough", "Rotherham",
-];
+const districts = editLayerContent.collections["col_districts_06960e68"].items.map((item) => item.fields["value"]);
 
 const marquee = [
-  "5.0 on Google", "55 local reviews", "Wath upon Dearne S63", "Fencing and bespoke gates",
-  "Decking and garden rooms", "Monday to Saturday",
+  editLayerContent.scalars["31137ad98ea9f249"], editLayerContent.scalars["a72d4c05f903efca"], editLayerContent.scalars["f7fe9a1cba48e80f"], editLayerContent.scalars["1e955de3cb5a7e05"],
+  editLayerContent.scalars["546f9980fb11e401"], editLayerContent.scalars["74a5e4f82e621d7f"],
 ];
 
-const reviews = [
-  {
-    text: `Cannot recommend Ricky enough. He has completely transformed our garden and brought the ideas in my head to life, and the finished product is better than I could have ever imagined. Not only does Ricky take great pride in his work and finish everything to perfection, he is such a nice and friendly bloke too and was a pleasure to have working at our home.`,
-    by: "Lauren, Google review",
-  },
-  {
-    text: `Ricky supplied and fitted new wooden gates and posts for us, and made the whole experience a pleasure. He was on time every day he worked, and also when he came out to quote. He talked through every detail and option of what we could have, and his time-served trade experience shines through. The job went exactly to plan and the end result is superb.`,
-    by: "Warren, Google review",
-  },
-  {
-    text: `After being happy with a fence fitting earlier in the year, I am delighted again with the summerhouse Ricky has built for me. His work ethic was fantastic, always tidied up after himself and always communicated well. From quoting I could see he wanted the job and enjoyed the project itself. The quality of work was amazing and ended up being better than I imagined.`,
-    by: "Martin, Google review",
-  },
-  {
-    text: `Ricky has done an unbelievable job, we are absolutely blown away with how it has turned out. Can't thank you enough, top service, always on time even in the pouring rain.`,
-    by: "Lisa, Google review",
-  },
-];
+const reviews = editLayerContent.collections["col_reviews_83a2699a"].items.map((item) => ({
+  id: item.id,
+  "text": item.fields["text"],
+  "by": item.fields["by"],
+}));
 
-const process = [
-  { n: "01", title: "Come out and quote", body: "Ricky visits, looks at the garden or boundary, talks through the options and gives you a straight price in person." },
-  { n: "02", title: "Agree the design and materials", body: "You settle on the fencing, gates or garden layout and the materials, so you know exactly what is going in." },
-  { n: "03", title: "Built on site", body: "The fencing, gates, decking or landscaping is built and set true, with the work kept neat as it goes." },
-  { n: "04", title: "Finished and left tidy", body: "The job is finished to plan, checked over, and the garden left clean and ready to use." },
-];
+const process = editLayerContent.collections["col_process_159c3656"].items.map((item) => ({
+  id: item.id,
+  "n": item.fields["n"],
+  "title": item.fields["title"],
+  "body": item.fields["body"],
+}));
 
 export default function Page() {
   return (
@@ -120,17 +83,16 @@ export default function Page() {
         {/* HERO */}
         <section className="hero" data-section-id="hero">
           <div className="hero-media">
-            <img src="/assets/images/01-places.webp" alt="Finished garden build by Unique Fencing & Landscapes in Wath upon Dearne, with a timber-clad garden room, stone-faced pond and fencing" loading="eager" />
+            <img src={editLayerContent.media["media_app-page-tsx-123-12_2d14928a"].publishedSrc} alt={editLayerContent.media["media_app-page-tsx-123-12_2d14928a"].alt} loading="eager" />
           </div>
           <div className="hero-scrim" />
           <div className="container hero-inner">
-            <p className="eyebrow">Fencing &amp; landscaping, Wath upon Dearne S63</p>
-            <h1>Fencing and landscaping in Wath upon Dearne, built to last.</h1>
+            <p className="eyebrow">{editLayerContent.scalars["9684def4c0fa1f8a"]}</p>
+            <h1>{editLayerContent.scalars["c4e05025c670d372"]}</h1>
             <p className="hero-sub">
-              Unique Fencing &amp; Landscapes builds closed-board fencing, bespoke gates, decking and full garden transformations across the Dearne Valley and Rotherham, set out true and left tidy.
-            </p>
+              {editLayerContent.scalars["f90123a400c7b2f9"]}</p>
             <div className="hero-cta">
-              <a className="btn btn-primary" href="#quote">Get a quote</a>
+              <a className="btn btn-primary" href="#quote">{editLayerContent.scalars["34f5b66a155bfb6e"]}</a>
               <a className="btn btn-secondary" href={`tel:${PHONE_TEL}`} style={{ color: "#fff", borderColor: "#fff" }}>Call {PHONE}</a>
             </div>
             <p className="hero-proof"><span className="accent-text">5.0</span> on Google · 55 reviews</p>
@@ -151,22 +113,22 @@ export default function Page() {
         {/* THE DIFFERENCE (about) */}
         <section className="section difference" data-section-id="the-difference">
           <div className="container">
-            <p className="eyebrow" data-reveal>What sets the work apart</p>
+            <p className="eyebrow" data-reveal>{editLayerContent.scalars["875b6dcd9d31b617"]}</p>
             <div className="difference-item" data-reveal>
-              <h3>Built and finished to a bespoke standard.</h3>
-              <p>From closed-board fencing to gates, decking and whole gardens, the work is built on site and finished to the standard homeowners hoped for, and often better than they imagined.</p>
+              <h3>{editLayerContent.scalars["b7db2abb8c08f5a2"]}</h3>
+              <p>{editLayerContent.scalars["8aee89401ea05d5c"]}</p>
             </div>
             <div className="difference-item" data-reveal>
               <h3>Time-served, and quoted in <span className="accent-text">person</span>.</h3>
-              <p>Ricky comes out to look at the job, talks through the materials and options, and gives a straight price, with years of trade experience behind every fence, gate and garden.</p>
+              <p>{editLayerContent.scalars["c09a7040a4b20a37"]}</p>
             </div>
             <div className="difference-item" data-reveal>
-              <h3>On time, and left tidy.</h3>
-              <p>The job turns up when it should, even in the rain, gets done to plan, and the garden is left clean at the end, the part customers mention again and again.</p>
+              <h3>{editLayerContent.scalars["dff80a53d53398d0"]}</h3>
+              <p>{editLayerContent.scalars["7cdd7bc69399999d"]}</p>
             </div>
             <div className="stats-band" data-reveal>
               {stats.map((s) => (
-                <div className="stat" key={s.label}>
+                <div className="stat" key={s.id}>
                   <div className="stat-num">{s.num}</div>
                   <div className="stat-label">{s.label}</div>
                 </div>
@@ -178,11 +140,11 @@ export default function Page() {
         {/* SERVICES */}
         <section className="section" data-section-id="services">
           <div className="container">
-            <h2 data-reveal>What Ricky builds</h2>
-            <p className="section-intro" data-reveal>Fencing and landscaping work across Wath upon Dearne and the Dearne Valley, from a single fence run to a whole garden.</p>
+            <h2 data-reveal>{editLayerContent.scalars["44c11e9c811debcb"]}</h2>
+            <p className="section-intro" data-reveal>{editLayerContent.scalars["1bba5d0740e1ae97"]}</p>
             <div style={{ marginTop: "1.5rem" }}>
               {services.map((s) => (
-                <div className="service-row" key={s.name} data-reveal>
+                <div className="service-row" key={s.id} data-reveal>
                   <span className="service-dot" aria-hidden="true" />
                   <div>
                     <div className="service-name">{s.name}</div>
@@ -197,11 +159,11 @@ export default function Page() {
         {/* GALLERY */}
         <section className="section" data-section-id="gallery" id="work">
           <div className="container">
-            <h2 data-reveal>Recent fencing and garden work</h2>
-            <p className="section-intro" data-reveal>A selection of finished fencing, gates, decking and garden builds from around the Dearne Valley.</p>
+            <h2 data-reveal>{editLayerContent.scalars["a075cb8c9d50109b"]}</h2>
+            <p className="section-intro" data-reveal>{editLayerContent.scalars["0a06aa1567428278"]}</p>
             <div className="gallery-masonry" style={{ marginTop: "1.5rem" }}>
               {gallery.map((g) => (
-                <figure className="gallery-item" key={g.src}>
+                <figure className="gallery-item" key={g.id}>
                   <img src={g.src} alt={g.cap} loading="lazy" />
                   <figcaption className="gallery-cap">{g.cap}</figcaption>
                 </figure>
@@ -213,7 +175,7 @@ export default function Page() {
         {/* REVIEWS */}
         <section className="section reviews" data-section-id="reviews" id="reviews">
           <div className="container">
-            <h2 data-reveal>What Dearne Valley homeowners say</h2>
+            <h2 data-reveal>{editLayerContent.scalars["1fa90f38d80ab86d"]}</h2>
             <p className="review-stat" data-reveal><span>5.0</span> Google rating, 55 reviews</p>
             <div className="review-grid">
               {reviews.map((r) => (
@@ -230,10 +192,10 @@ export default function Page() {
         {/* PROCESS */}
         <section className="section process" data-section-id="process">
           <div className="container">
-            <p className="eyebrow" data-reveal>How a job works</p>
+            <p className="eyebrow" data-reveal>{editLayerContent.scalars["99e1fad92693baa5"]}</p>
             <div className="process-grid">
               {process.map((p) => (
-                <div className="process-step" key={p.n} data-reveal>
+                <div className="process-step" key={p.id} data-reveal>
                   <div className="process-num">{p.n}</div>
                   <div>
                     <div className="process-title">{p.title}</div>
@@ -248,7 +210,7 @@ export default function Page() {
         {/* AREAS + HOURS */}
         <section className="section" data-section-id="areas" id="areas">
           <div className="container">
-            <h2 data-reveal>Where Ricky works</h2>
+            <h2 data-reveal>{editLayerContent.scalars["21cc5cfbb9a418d0"]}</h2>
             <div className="areas-grid" style={{ marginTop: "1.5rem" }}>
               <div className="map-embed" data-reveal>
                 <iframe
@@ -259,13 +221,13 @@ export default function Page() {
                 />
               </div>
               <div data-reveal>
-                <p>Based in Wath upon Dearne, Ricky covers the Dearne Valley and the wider Rotherham and Barnsley area, from Brampton Bierlow and Swinton across to Mexborough, Wombwell and Rawmarsh.</p>
+                <p>{editLayerContent.scalars["3590c3bc97275c9a"]}</p>
                 <ul className="areas-districts">
                   {districts.map((d) => (
                     <li key={d}>{d}</li>
                   ))}
                 </ul>
-                <p className="hours">Monday to Friday, 7am to 6pm. Saturday, 7am to 4pm.</p>
+                <p className="hours">{editLayerContent.scalars["ca59aed7f91a3a03"]}</p>
               </div>
             </div>
           </div>
@@ -276,15 +238,14 @@ export default function Page() {
           <div className="container">
             <div className="quote-grid">
               <div className="quote-aside" data-reveal>
-                <p className="eyebrow">Get in touch</p>
-                <h2>Get a quote for your fencing or garden project</h2>
+                <p className="eyebrow">{editLayerContent.scalars["0e006cc85e5245b6"]}</p>
+                <h2>{editLayerContent.scalars["fb3c7ed5e338459e"]}</h2>
                 <p className="quote-lead">
-                  Tell Ricky about the job - the boundary, gates, decking or garden you&apos;re after and roughly when - and he&apos;ll come back to you with a price. Photos of the space help if you have them.
-                </p>
+                  {editLayerContent.scalars["576ed21c6ab0fd4e"]}</p>
                 <dl className="quote-details">
                   <div><dt>Call</dt><dd><a href={`tel:${PHONE_TEL}`}>{PHONE}</a></dd></div>
-                  <div><dt>Based</dt><dd>Wath upon Dearne, S63</dd></div>
-                  <div><dt>Hours</dt><dd>Mon to Fri 7am-6pm, Sat 7am-4pm</dd></div>
+                  <div><dt>Based</dt><dd>{editLayerContent.scalars["6ee41aaf2eaa711d"]}</dd></div>
+                  <div><dt>Hours</dt><dd>{editLayerContent.scalars["f2c7bbb60e21fdef"]}</dd></div>
                 </dl>
               </div>
               <div className="quote-formwrap" data-reveal>
@@ -304,7 +265,7 @@ export default function Page() {
               <p style={{ marginTop: "0.5rem" }}><a href={`tel:${PHONE_TEL}`}>{PHONE}</a></p>
             </div>
             <div>
-              <h4>Areas</h4>
+              <h4>{editLayerContent.scalars["6e873bb9481be806"]}</h4>
               <ul className="footer-links">
                 <li>Wath upon Dearne</li>
                 <li>Brampton Bierlow</li>
@@ -313,11 +274,11 @@ export default function Page() {
                 <li>Wombwell</li>
                 <li>Rotherham</li>
               </ul>
-              <h4 style={{ marginTop: "1.25rem" }}>Hours</h4>
+              <h4 style={{ marginTop: "1.25rem" }}>{editLayerContent.scalars["2a5376aff8ab3796"]}</h4>
               <p style={{ margin: 0 }}>Mon to Fri 7am-6pm, Sat 7am-4pm</p>
             </div>
             <div>
-              <h4>Site</h4>
+              <h4>{editLayerContent.scalars["51e17a0cc5680db9"]}</h4>
               <ul className="footer-links">
                 <li><a href="#work">Work</a></li>
                 <li><a href="#reviews">Reviews</a></li>
