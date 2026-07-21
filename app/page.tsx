@@ -295,7 +295,7 @@ export default function Page() {
       </footer>
 
       <div id="mobile-quote-bar" aria-hidden="true">
-        <a className="btn btn-primary" href="#quote">{editLayerContent["67e5bc5903e3cad6"]}</a>
+        <a className="btn btn-primary" href="#quote">Get a quote</a>
       </div>
 
       <SiteEnhancements />
