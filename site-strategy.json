@@ -1,0 +1,46 @@
+{
+  "slug": "unique-fencing-landscapes",
+  "business_name": "Unique Fencing & Landscapes",
+  "trade": "Fencing and landscaping contractor",
+  "base_location": "Wath upon Dearne, Rotherham S63",
+  "service_radius_note": "Wath upon Dearne, the Dearne Valley and the wider Rotherham and Barnsley area",
+  "positioning_statement": "A time-served fencing and landscaping contractor in Wath upon Dearne: closed-board fencing, bespoke gates, decking and full garden builds, set true and finished to a standard reviewers rate 5.0.",
+  "distinctive_angle": "Fencing, gates and full garden transformations built and finished to a bespoke standard by Ricky, a time-served tradesman who quotes in person, turns up on time and tidies up after himself, rated 5.0 from 55 Google reviews.",
+  "evidence_anchors": [
+    "Google 5.0 from 55 reviews",
+    "Reviews: bespoke wooden and metal gates made and fitted, robust and to a superb finish",
+    "Reviews: transformed the whole garden, better than imagined; patios, grass and gates",
+    "Reviews: summerhouse, shed and fencing built, quality better than imagined",
+    "Reviews: time-served trade experience, quotes and works on time, tidies up",
+    "Work shown: closed-board and arched-top fencing, decking, garden rooms, log and bin stores, sleeper walls, metal bow-top gates and railings"
+  ],
+  "primary_cta": "Get a quote",
+  "secondary_cta": "Call 07743 187856",
+  "tone": "Grounded, plain-spoken Yorkshire trade. Lets the finished work and the reviews carry it; no salesy language.",
+  "owner_name_usage": {
+    "name": "Ricky",
+    "allowed": true,
+    "rationale": "brief.contact_name_usage_allowed is true; named in 5 review bodies (high confidence) and on the on-site company sign as director. Clears the SKILL named-in-reviews test.",
+    "usage": "Sparing, factual; never first-person hero narrative or personal backstory."
+  },
+  "gallery": {
+    "gate_passes": true,
+    "finished_count": 8,
+    "hero": "01-places.webp",
+    "included": ["02-places.webp", "05-places.webp", "03-places.webp", "07-places.webp", "04-places.webp", "06-places.webp", "09-places.webp", "08-places.webp"],
+    "excluded_wip": ["10-places.webp"]
+  },
+  "design_seed": {
+    "palette_family": "green-natural",
+    "anchor": "#274a30",
+    "supporting": "#9db593",
+    "accent": "#cdaa4a",
+    "ink": "#1B241C",
+    "background": "#F1F3EC",
+    "body_font": "Manrope",
+    "display_font": "Bricolage Grotesque",
+    "display_category": "sans-display",
+    "brand_source": "allocated"
+  },
+  "generic_plan": false
+}

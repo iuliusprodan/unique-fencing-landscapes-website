@@ -1,0 +1,26 @@
+{
+  "slug": "unique-fencing-landscapes",
+  "confidence": "high",
+  "distinctive_angle": "Fencing, gates and full garden transformations built and finished to a bespoke standard by Ricky, a time-served tradesman across Wath upon Dearne who quotes in person, turns up on time and tidies up after himself, rated 5.0 from 55 Google reviews.",
+  "tone_words": ["grounded", "time-served", "bespoke", "plain-spoken", "reliable"],
+  "specific_proof_points": [
+    "Rated 5.0 on Google from 55 reviews",
+    "Bespoke wooden and metal gates made and fitted, robust and finished superbly",
+    "Whole gardens transformed with fencing, patios, decking and gates",
+    "Summerhouses, garden rooms, sheds and log stores built on site",
+    "Time-served trade experience, quotes in person and works to plan",
+    "Turns up on time, even in the rain, and tidies up after himself"
+  ],
+  "banned": [
+    "no em or en dashes",
+    "no generic salesy phrases",
+    "no meta-provenance (never explain the copy came from reviews/Google)",
+    "no first-person hero narrative or owner backstory",
+    "no unsupported badges"
+  ],
+  "owner_name": {
+    "name": "Ricky",
+    "usage_allowed": true,
+    "note": "brief.contact_name_usage_allowed true; named in 5 review bodies and on the on-site company sign. Use sparingly and factually."
+  }
+}

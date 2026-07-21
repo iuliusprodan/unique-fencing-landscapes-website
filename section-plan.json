@@ -1,0 +1,53 @@
+{
+  "slug": "unique-fencing-landscapes",
+  "generic_plan": false,
+  "rhythm": "hero -> proof strip -> what sets the work apart (about, 3 content rows + stats inline) -> services -> gallery -> reviews -> process -> areas + hours -> contact (two-col, dark ink)",
+  "sections": [
+    {
+      "id": "hero",
+      "purpose": "Trade-led headline: fencing and landscaping in Wath upon Dearne. Full-bleed hero 01 (finished garden build with cladding, water feature and stone). CTAs: Get a quote + call.",
+      "headline": "Fencing and landscaping in Wath upon Dearne, built to last.",
+      "image": "01-places.webp"
+    },
+    {
+      "id": "proof-strip",
+      "purpose": "Evidence marquee: 5.0 on Google, 55 reviews, Wath upon Dearne S63, fencing and gates, decking and garden rooms, Mon-Sat. Infinite loop, animates all viewports.",
+      "image": null
+    },
+    {
+      "id": "the-difference",
+      "purpose": "About / what sets Ricky's work apart. 3 content rows from review evidence (built and finished bespoke, time-served trade + quotes in person, on time and tidy) + inline stats band (5.0, 55 reviews, Mon-Sat).",
+      "image": null
+    },
+    {
+      "id": "services",
+      "purpose": "5 real services from work shown + reviews: fencing, gates, decking and patios, garden rooms and summerhouses, landscaping. Single gold dot marker per row (no codes, numbers or icons).",
+      "image": null
+    },
+    {
+      "id": "gallery",
+      "purpose": "Recent work. 8 finished photos (gate passes: 8 role-c, multiple unambiguous results). Masonry, neutral captions + area.",
+      "image": "02,05,03,07,04,06,09,08 (+01 hero)"
+    },
+    {
+      "id": "reviews",
+      "purpose": "Exactly one review section. 4 Google review quotes, attributed first name + 'Google review'. Named reviewers checked against brief.reviews; Ricky is the allowed contact name.",
+      "image": null
+    },
+    {
+      "id": "process",
+      "purpose": "How a job works - a real 4-step sequence (numbers allowed here only): come out and quote in person, agree the design and materials, build it, finish and leave it tidy.",
+      "image": null
+    },
+    {
+      "id": "areas",
+      "purpose": "Coverage: 12 real Dearne Valley / Rotherham / Barnsley districts around S63 + framing sentence + keyless Google Maps embed on Wath upon Dearne S63 + hours.",
+      "image": null
+    },
+    {
+      "id": "quote",
+      "purpose": "Two-column contact on dark ink (forest-deep). Left: framing + phone/base/hours. Right: presentational quote form.",
+      "image": null
+    }
+  ]
+}
